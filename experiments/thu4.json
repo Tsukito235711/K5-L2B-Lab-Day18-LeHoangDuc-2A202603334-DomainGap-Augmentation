@@ -1,0 +1,14 @@
+{
+  "note": "Thêm mosaic vào cấu hình tốt nhất để xem ghép ảnh có giúp phát hiện vật nhỏ không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
